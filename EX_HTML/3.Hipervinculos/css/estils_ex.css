@@ -1,0 +1,10 @@
+a{
+    text-decoration: none;
+    color: black;
+
+    padding: 12px 25px;
+}
+
+a:hover{
+    text-decoration: underline;
+}
